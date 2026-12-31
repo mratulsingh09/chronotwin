@@ -1,0 +1,14 @@
+{
+  "camera_id": "cam_01",
+  "image_width": 1920,
+  "image_height": 1080,
+  "image_points": [
+    [120, 820], [1800, 820], [1600, 400], [320, 400], [960, 1050], [960, 300]
+  ],
+  "floor_points": [
+    [2.0, 28.0], [28.0, 28.0], [25.0, 10.0], [5.0, 10.0], [15.0, 30.0], [15.0, 2.0]
+  ],
+  "floor_polygon": [[0,0],[30,0],[30,30],[0,30]],
+  "method": "RANSAC",
+  "notes": "Sample calibration for demo_station venue. Replace image_points with actual pixel coordinates from your camera feed."
+}
